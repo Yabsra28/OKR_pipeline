@@ -1,0 +1,5 @@
+[2025-08-26 15:47:40 +0300] [19430] [INFO] Starting gunicorn 23.0.0
+[2025-08-26 15:47:40 +0300] [19430] [INFO] Listening at: http://[::]:8793 (19430)
+[2025-08-26 15:47:40 +0300] [19430] [INFO] Using worker: sync
+[2025-08-26 15:47:40 +0300] [19431] [INFO] Booting worker with pid: 19431
+[2025-08-26 15:47:40 +0300] [19432] [INFO] Booting worker with pid: 19432

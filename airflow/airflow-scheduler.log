@@ -1,0 +1,53 @@
+2025-08-26 12:26:30,612 INFO - Loaded executor: LocalExecutor
+2025-08-26 12:28:32,006 INFO - Starting the scheduler
+2025-08-26 12:28:32,007 INFO - Processing each file at most -1 times
+2025-08-26 12:28:32,311 INFO - Launched DagFileProcessorManager with pid: 92586
+2025-08-26 12:28:32,314 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 12:28:32,327 INFO - Configured default timezone UTC
+2025-08-26 12:28:32,339 INFO - Marked 2 SchedulerJob instances as failed
+2025-08-26 12:28:32,493 INFO - Heartbeat recovered after 122.67 seconds
+2025-08-26 12:30:20,216 INFO - Heartbeat recovered after 75.80 seconds
+2025-08-26 12:33:37,349 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 12:33:37,395 INFO - Marked 1 SchedulerJob instances as failed
+2025-08-26 12:38:41,126 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 12:43:43,948 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 13:59:18,310 INFO - Heartbeat recovered after 4368.94 seconds
+2025-08-26 14:01:26,724 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 14:06:29,302 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 14:11:31,729 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 14:16:33,972 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 14:21:36,017 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 14:26:37,765 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 14:31:39,116 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 14:36:40,634 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 14:41:42,205 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 14:46:43,811 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 14:51:45,637 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 14:56:47,263 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 15:01:48,937 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 15:06:50,356 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 15:11:52,295 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 15:16:53,896 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 15:20:35,298 INFO - Exiting gracefully upon receiving signal 15
+2025-08-26 15:20:36,493 INFO - Sending 15 to group 92586. PIDs of all processes in the group: [92586]
+2025-08-26 15:20:36,494 INFO - Sending the signal 15 to group 92586
+2025-08-26 15:20:36,638 INFO - Process psutil.Process(pid=92586, status='terminated', exitcode=0, started='13:41:51') (92586) terminated with exit code 0
+2025-08-26 15:20:36,648 INFO - Shutting down LocalExecutor; waiting for running tasks to finish.  Signal again if you don't want to wait.
+2025-08-26 15:20:37,692 INFO - Sending 15 to group 92586. PIDs of all processes in the group: []
+2025-08-26 15:20:37,693 INFO - Sending the signal 15 to group 92586
+2025-08-26 15:20:37,695 INFO - Sending the signal 15 to process 92586 as process group is missing.
+2025-08-26 15:20:37,696 INFO - Exited execute loop
+2025-08-26 15:40:21,189 INFO - Loaded executor: LocalExecutor
+2025-08-26 15:43:06,495 INFO - Starting the scheduler
+2025-08-26 15:43:06,515 INFO - Processing each file at most -1 times
+2025-08-26 15:43:07,119 INFO - Launched DagFileProcessorManager with pid: 13260
+2025-08-26 15:43:07,126 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-26 15:43:07,146 INFO - Configured default timezone UTC
+2025-08-26 15:43:07,192 INFO - Marked 1 SchedulerJob instances as failed
+2025-08-26 15:43:07,571 INFO - Heartbeat recovered after 168.98 seconds
+2025-08-26 15:45:44,166 INFO - Exiting gracefully upon receiving signal 15
+2025-08-26 15:45:44,724 INFO - Sending 15 to group 13260. PIDs of all processes in the group: []
+2025-08-26 15:45:44,725 INFO - Sending the signal 15 to group 13260
+2025-08-26 15:45:44,725 INFO - Sending the signal 15 to process 13260 as process group is missing.
+2025-08-26 15:45:44,726 INFO - Shutting down LocalExecutor; waiting for running tasks to finish.  Signal again if you don't want to wait.
+2025-08-26 15:47:40,027 INFO - Loaded executor: LocalExecutor
